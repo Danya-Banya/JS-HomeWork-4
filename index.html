@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS HomeWork #4</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="forms">
+    <form id="postForm" class="postForm">
+      <h1>Форма для отправки нового товара</h1>
+      <h2 id="error-toast-post"></h2>
+      <input
+        type="text"
+        placeholder="Введите название нового товара..."
+        id="newProductName"
+      />
+      <input
+        type="number"
+        placeholder="Введите цену нового товара..."
+        id="newProductPrice"
+      />
+      <button type="submit" class="sendBtn" id="sendBtn">
+        Отправить товар
+      </button>
+    </form>
+    <form id="changeForm" class="postForm">
+      <h1>Форма для изменения названия продукта</h1>
+      <h2 id="error-toast-change"></h2>
+      <input
+        type="text"
+        placeholder="Введите новое название для товара..."
+        id="productNewName"
+      />
+      <input
+        type="number"
+        placeholder="Введите id изменяемого товара..."
+        id="productChangeId"
+      />
+      <button type="submit" class="sendBtn" id="changeBtn">
+        Изменить товар
+      </button>
+    </form>
+    </div>
+
+    <div id="productsContainer"></div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
